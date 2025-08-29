@@ -1,0 +1,10 @@
+crewai
+crewai-tools
+litellm
+beautifulsoup4
+requests
+duckduckgo-search
+lxml
+firecrawl-py
+python-dotenv
+langchain-openai
